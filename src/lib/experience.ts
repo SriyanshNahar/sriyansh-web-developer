@@ -35,7 +35,7 @@ export const experience: ExperienceRole[] = [
     title: "Freelance / Independent Web Developer & Designer",
     org: "Self-employed",
     location: "Remote",
-    period: "1.5 years",
+    period: "Ongoing",
     summary:
       "Independent website development, UI/UX design, e-commerce projects, and digital solutions for businesses and personal projects.",
     bullets: [
@@ -53,7 +53,7 @@ export const experience: ExperienceRole[] = [
     title: "Angular Developer Intern",
     org: "OneRoof Technologies LLP",
     location: "Mulund, Mumbai, Maharashtra",
-    period: "1 year",
+    period: "Internship — Sept 2024 to Apr 2025",
     summary:
       "Practical experience in modern frontend development and component-based web applications.",
     bullets: [
@@ -71,7 +71,7 @@ export const experience: ExperienceRole[] = [
     title: "Web Designer / Software Developer Intern",
     org: "Craft Silicon",
     location: "Ahmedabad, Gujarat",
-    period: "6 months",
+    period: "Internship — June 2023 to Aug 2023",
     summary:
       "Contributed to design and development of web-based solutions — UI design, frontend development, and database integration.",
     bullets: [
